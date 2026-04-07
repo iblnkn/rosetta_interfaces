@@ -15,6 +15,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "action/ManageEpisode.action"
   "action/RecordEpisode.action"
   "action/RunPolicy.action"
+  "msg/HilInterventionStats.msg"
   "srv/StartRecording.srv"
   "srv/StartHILEpisode.srv"
   DEPENDENCIES action_msgs
